@@ -96,11 +96,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/65.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/JzB0g3T4/images.jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Zee Bangla HD (S1)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/JzB0g3T4/images.jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Zee Bangla HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/59.m3u8
-
-#EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://i.postimg.cc/tJYx6vyL/download.jpg"",Zee Bangla HD (S2)
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RZpXtHLY/images-(2).jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚", Colors Bangla HD

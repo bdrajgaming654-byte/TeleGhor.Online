@@ -82,7 +82,7 @@ https://stream-through-spark.lovable.app/api/proxy?u=http://live.ftpbdlive.com:8
 
 
 #EXTINF:-1 tvg-id="" tvg-name="DISCOVERY BANGLA" tvg-logo="https://i.postimg.cc/q7TQ21XW/channels4-profile.jpg" group-title="DECUMENTERY",🪩 DISCOVERY BANGLA 
-https://stream-through-spark.lovable.app/api/proxy?u=http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8
 
 
 
@@ -91,7 +91,9 @@ https://stream-through-spark.lovable.app/api/proxy?u=http://live.ftpbdlive.com:8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HxnfZz2J/Star-Jalsha-logo-2023-(1).png" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTM3U
+
+
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/JzB0g3T4/images.jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Zee Bangla HD (S1)
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/59.m3u8
@@ -103,7 +105,8 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b8960
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RZpXtHLY/images-(2).jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚", Colors Bangla HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/60.m3u8
 
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BvhKnrHV/images-(3).jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Sony আট
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/62.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NMW4bt31/30e39fbb06e4afabaca332226f910365.png" group-title="Entertainment",SONY MAX HD

@@ -114,12 +114,12 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/in
                ----SPORTS-----
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports SELECT 1 HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/k47sTqYb/avczx27bw.webp" group-title="SPORTS", Star Sports SELECT 1 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports SELECT 2 HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wxZJv95c/Star-Sports-2.webp" group-title="SPORTS", Star Sports SELECT 2 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports 3
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FKTkQvsR/images.jpg" group-title="SPORTS", Star Sports 3
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/9.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Sony Sports 1 HD

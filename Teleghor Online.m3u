@@ -14,6 +14,9 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/41.m3u8
 #EXTINF:-1 group-title="BD-CHANNEL"tvg-logo="https://i.postimg.cc/76GX5wLZ/20240822-231119.png",Nexus 
 #EXTINF:-1 group-title="BD-CHANNEL" tvg-logo="https://i.postimg.cc/PxxzBhDM/20240822-230101.png",Mohona TV 
 https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NFDPYLSq/1677040358634-BTVogo.png" group-title="BD-CHANNEL",Deepto TV HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/47.m3u8
+
 #EXTINF:-1  tvg-logo="https://i.postimg.cc/xdj4TwHX/20240822-230629.png" group-title="BD-CHANNEL",Asian
 
 #EXTINF:-1 group-title="BD-CHANNEL" tvg-logo="https://i.postimg.cc/y6PZKhy9/images.png",Somoy TV

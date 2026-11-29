@@ -70,14 +70,8 @@ https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/tracks-v1a1/mono.m3u8
         ---INDIAN BANGLA----
 
 
-
-
-
-
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HxnfZz2J/Star-Jalsha-logo-2023-(1).png" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="JALAHA MOVIES" tvg-logo="https://i.postimg.cc/0540fw6H/Jalsha-Movies-HD-alt.webp" group-title="Indian Bangla",জলসা MOVIES
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/65.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/JzB0g3T4/images.jpg" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Zee Bangla HD
@@ -121,10 +115,8 @@ https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/5.m3u8
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/e190f393ddda707426d58a0f295bd7cd.jpg" group-title="Sports, Channels",Talk Sport
 https://tvsen6.aynaott.com/talkSPORT/index.m3u8
-
-
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="Cricket, Sports, Channels",Willow TV
-https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/48.m3u8
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e38c97217aa2b9b08475963910ec7e53_playmist_xtrem_sports400x400.png" group-title="Channels, Sports",Xtrem Sports 
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
 #EXTINF:-1 tvg-id="Channel1" tvg-name="" tvg-logo="https://i.postimg.cc/0yBzTy3w/unnamed.png" group-title="Sports",A Sports HD

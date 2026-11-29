@@ -91,8 +91,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3JLzZW6W/Sony-Aath-Logo.png" group-title="Entertainment", Sony Aath
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3JLzZW6W/Sony-Aath-Logo.png" group-title="Entertainment", Sony Max HD
+https://stream-through-spark.lovable.app/api/proxy?u=http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J0QXn2jh/20240823_020641.png" group-title="𝐈𝐧𝐝𝐢𝐚𝐧 𝐁𝐚𝐧𝐠𝐥𝐚",Enter 10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8

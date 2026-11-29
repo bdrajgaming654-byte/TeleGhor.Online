@@ -113,20 +113,91 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/in
 
                ----SPORTS-----
 
-#EXTINF:-1 tvg-id="490e6a84-17e2-42bb-8725-66af0c067239" tvg-name="Bein Sports" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73" group-title="SPORTS",Bein Sports 1
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/48.m3u8
-#EXTINF:-1 tvg-id="d49b0b2b-0132-4fd8-be49-88145477ee1d" tvg-name="Sports Grid" tvg-logo="https://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46" group-title="SPORTS",Sports Grid
-https://tvsen6.aynaott.com/SportsGrid/index.m3u8?e=1784102516&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=805223f37eb8e43994f002e68e736eea
-#EXTINF:-1 tvg-id="8cf7e03a-c0c4-4373-8b4f-d2f0c809472c" tvg-name="Goal TV" tvg-logo="https://s3.aynaott.com/storage/495e1816602db61aa4c2a348a257bd0a" group-title="SPORTS",Goal TV
-https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports SELECT 1 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports SELECT 2 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports 3
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/9.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Sony Sports 1 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Sony Sports 2 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Sony Sports 3 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Sony Sports 5 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/15.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", EURO SPORTS HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/16.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", TEN CRICKET 
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/19.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", PTV HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/21.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", CRICKBUZZ HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Willow 2 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Sky Sports Cricket HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/25.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", FOX  HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", TNT Sports 2 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/28.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", TNT Sports 3 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/29.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", BEIN Sports HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/31.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", BEIN Sports XTRA
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/34.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", UNITEB SPORTS 1 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/35.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", BEIN Sports 1 HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/30.m3u8
+
+
 #EXTINF:-1 tvg-id="" tvg-name="Star Sports 1 HD" tvg-logo="https://i.postimg.cc/PJw83jdF/images.jpg" group-title="SPORTS",Star Sports 1 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/5.m3u8
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/e190f393ddda707426d58a0f295bd7cd.jpg" group-title="SPORTS",Talk Sport
-https://tvsen6.aynaott.com/talkSPORT/index.m3u8
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="SPORTS",Willow TV
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/48.m3u8
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_e38c97217aa2b9b08475963910ec7e53_playmist_xtrem_sports400x400.png" group-title="SPORTS",Xtrem Sports 
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports 2
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8
+
 #EXTINF:-1 tvg-id="Channel1" tvg-name="" tvg-logo="https://i.postimg.cc/0yBzTy3w/unnamed.png" group-title="SPORTS",A Sports HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8
 #EXTINF:-1 tvg-id="TSportsHD" tvg-name="T Sports HD" tvg-logo="https://i.postimg.cc/5tFkXDQD/images-(1).jpg" group-title="SPORTS",T Sports HD

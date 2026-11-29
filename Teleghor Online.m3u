@@ -78,7 +78,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/55.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bJ8YnSJS/images-(1).jpg" group-title="Kids",SONY YAY
-https://stream-through-spark.lovable.app/api/proxy?u=http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-name="DISCOVERY BANGLA" tvg-logo="https://i.postimg.cc/q7TQ21XW/channels4-profile.jpg" group-title="DECUMENTERY",🪩 DISCOVERY BANGLA 

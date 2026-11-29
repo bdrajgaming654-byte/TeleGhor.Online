@@ -80,6 +80,9 @@ https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DurantoTV" tvg-logo="https://i.postimg.cc/hjP6nBMq/photo-1516779045.jpg" group-title="General",DURANTO TV HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/55.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="NICKBANGLA" tvg-logo="https://i.postimg.cc/59Xd2TZg/ef8561921c520d46a259243b578b9977-icon.png" group-title="General",NICK BANGLA
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bJ8YnSJS/images-(1).jpg" group-title="Kids",SONY YAY
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/23.m3u8

@@ -113,6 +113,11 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/in
                ----SPORTS-----
 
 
+#EXTINF:-1 tvg-id="Channel1" tvg-name="" tvg-logo="https://i.postimg.cc/0yBzTy3w/unnamed.png" group-title="SPORTS",A Sports HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8
+#EXTINF:-1 tvg-id="TSportsHD" tvg-name="T Sports HD" tvg-logo="https://i.postimg.cc/5tFkXDQD/images-(1).jpg" group-title="SPORTS",T Sports HD
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/s26NfWbT/597226-h.jpg" group-title="SPORTS", Star Sports SELECT 1 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8
 
@@ -197,10 +202,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/5.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wxZJv95c/Star-Sports-2.webp" group-title="SPORTS", Star Sports 2
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8
 
-#EXTINF:-1 tvg-id="Channel1" tvg-name="" tvg-logo="https://i.postimg.cc/0yBzTy3w/unnamed.png" group-title="SPORTS",A Sports HD
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8
-#EXTINF:-1 tvg-id="TSportsHD" tvg-name="T Sports HD" tvg-logo="https://i.postimg.cc/5tFkXDQD/images-(1).jpg" group-title="SPORTS",T Sports HD
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
+
 
 
              -----KIDS-----

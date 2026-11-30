@@ -162,40 +162,40 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/25.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", FOX  HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/q7vCX6gB/fox-hd-buyuk.png" group-title="SPORTS", FOX  HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", TNT Sports 2 HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RZXWFCdy/2c41d54b5cb9e40370534f18f7551fd0.jpg" group-title="SPORTS", TNT Sports 2 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/28.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", TNT Sports 3 HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W4d11GtQ/tv-station-tnt-sports-3-cl-2562.png" group-title="SPORTS", TNT Sports 3 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/29.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", BEIN Sports HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dGqSZkC/images-(1).png" group-title="SPORTS", BEIN Sports HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/31.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", BEIN Sports XTRA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TYsSXnMN/Bein-jpg.jpg" group-title="SPORTS", BEIN Sports XTRA
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/34.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", UNITEB SPORTS 1 HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/fbDv4bL0/channels4-profile.jpg" group-title="SPORTS", UNITEB SPORTS 1 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/35.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", BEIN Sports 1 HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZB4sYML/images.png" group-title="SPORTS", BEIN Sports 1 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/30.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-name="Star Sports 1 HD" tvg-logo="https://i.postimg.cc/PJw83jdF/images.jpg" group-title="SPORTS",Star Sports 1 HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/5.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLzXY6j/hqdefault.jpg" group-title="SPORTS", Star Sports 2
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wxZJv95c/Star-Sports-2.webp" group-title="SPORTS", Star Sports 2
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8
 
 #EXTINF:-1 tvg-id="Channel1" tvg-name="" tvg-logo="https://i.postimg.cc/0yBzTy3w/unnamed.png" group-title="SPORTS",A Sports HD
